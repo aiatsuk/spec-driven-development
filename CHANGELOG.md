@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.2 — 2026-12-09
+
+- `SKILL.md` is rewritten around the goal, the reasons and what "done" means for `/spec new` and
+  `/spec check`, instead of fifteen numbered steps. A numbered order is kept only for apply and
+  verify, where the lifecycle enforces it. The human approval and authorization gates and the
+  single actual-diff verification at the end are unchanged; nothing adds review passes between
+  steps.
+- `assets/spec.template.md` no longer writes the requirement line with a capitalized `MUST`.
+- Commands, lifecycle states, template field names and schemas are unchanged.
+
 ## 1.1.1 — 2026-11-10
 
 - Skill frontmatter says `model: inherit` and keeps `effort: high`. A frontmatter pin lasts one turn and each model switch
