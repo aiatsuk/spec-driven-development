@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.3 — 2026-12-13
+## 1.1.3 — 2026-12-14
 
 - Host portability: the skill and `references/host-integration.md` no longer invite specialist agents
   for review quality. They say nothing depends on separate agents, that each starts cold and adds its
