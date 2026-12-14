@@ -140,7 +140,9 @@ readiness review, and Review Brief contract.
 ## Host portability
 
 The same gates hold in Codex, Claude Code, OpenCode, Cursor, Code Assistant, and sequential-only
-hosts. Specialist agents can speed work up, but nothing depends on them. Read
+hosts. Nothing depends on separate agents: each starts cold and adds its own cost, so use one only
+for a piece that is independent and large enough to repay that, such as risk passes over unrelated
+subsystems. Read
 [references/host-integration.md](references/host-integration.md) only when installing, routing, or
 adapting `/spec` for a host.
 

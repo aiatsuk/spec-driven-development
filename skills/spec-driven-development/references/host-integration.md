@@ -33,10 +33,11 @@ claim a native command exists unless discovery proves it.
 
 ## Specialist-agent fallback
 
-Independent product, architecture, risk, implementation, and QA passes can improve review quality
-when the host supports isolated agents. They are synchronous inputs to one coordinator and cannot
-approve, broaden scope, weaken constraints, or bypass state gates.
+Where the host supports isolated agents, a separate agent is worth its start-up cost only for a
+piece that is independent and sizeable, such as risk passes over unrelated subsystems. A package
+that fits one context is cheaper to work through directly. Agents are synchronous inputs to one
+coordinator and cannot approve, broaden scope, weaken constraints, or bypass state gates.
 
-When specialists are unavailable, run the same passes sequentially in fresh mental/contextual
-sections. Preserve artifacts, traceability, human gates, and verification requirements. Do not
+When isolated agents are unavailable, run the passes they would have taken one after another in
+fresh mental/contextual sections. Preserve artifacts, traceability, human gates, and verification requirements. Do not
 imply asynchronous work or reduced safety.
